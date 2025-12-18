@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #a86075);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    background: #ffffff;
+    padding: 20px 25px 25px;
+    border-radius: 16px;
+    width: 1000px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    margin: 5px 0;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    background: #f3f4f6;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.toolbar button {
+    background: white;
+    border: none;
+    padding: 10px 14px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+}
+
+.toolbar button:hover,
+.toolbar button.active {
+    background: #667eea;
+    color: white;
+    transform: scale(1.05);
+}
+
+input[type="color"] {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    width: 120px;
+}
+
+.fill-toggle {
+    font-size: 14px;
+    color: #333;
+}
+
+canvas {
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    cursor: crosshair;
+}
